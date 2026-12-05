@@ -12,5 +12,7 @@
   <!-- Axis Kuhlii core repositories -->
   <project path="android" name="axis_kuhlii_manifest" remote="axiskuhlii" />
   <project path="vendor/axis_kuhlii" name="axis_kuhlii_vendor" remote="axiskuhlii" />
+  <project path="packages/apps/KuhliiSettings" name="axis_kuhlii_settings" remote="axiskuhlii" />
+  <project path="packages/apps/KuhliiUpdater" name="axis_kuhlii_updater" remote="axiskuhlii" />
 
 </manifest>
