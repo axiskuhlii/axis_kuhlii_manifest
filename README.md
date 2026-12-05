@@ -6,8 +6,9 @@ Android 17 (`android-17.0.0_r1`, trunk-stable target release `cp2a`) source mani
 
 ## Architecture
 
+- **Branches:** `master` (default) and `ak-17.0` (Android 17 release branch, kept in sync with `master`)
 - **Upstream Base:** `LineageOS/android` (`lineage-24.0`, tracking `refs/tags/android-17.0.0_r1`)
-- **Minimal-Fork Policy:** Phase 2 introduces zero forks of upstream AOSP frameworks or SoC HALs. Only `android` (`axis_kuhlii_manifest`) and `vendor/axis_kuhlii` (`axis_kuhlii_vendor`) are layered via `snippets/aosp_removals.xml` and `snippets/axis_kuhlii.xml`.
+- **Minimal-Fork Policy:** Introduces zero forks of upstream AOSP frameworks or SoC HALs. Only `android` (`axis_kuhlii_manifest`) and `vendor/axis_kuhlii` (`axis_kuhlii_vendor`) are layered via `snippets/aosp_removals.xml` and `snippets/axis_kuhlii.xml`. Device-specific trees (such as `device_xiaomi_ginkgo`) opt in cleanly via `.repo/local_manifests/`.
 
 ---
 
