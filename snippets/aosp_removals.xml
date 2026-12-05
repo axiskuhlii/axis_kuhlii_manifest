@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+  SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+
+  <!-- Replace upstream android manifest project with axis_kuhlii_manifest -->
+  <remove-project name="LineageOS/android" />
+
+</manifest>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+  SPDX-License-Identifier: Apache-2.0
+-->
+<manifest>
+
+  <remote  name="axiskuhlii"
+           fetch="https://github.com/axiskuhlii"
+           revision="refs/heads/ak-17.0" />
+
+  <!-- Axis Kuhlii core repositories -->
+  <project path="android" name="axis_kuhlii_manifest" remote="axiskuhlii" />
+  <project path="vendor/axis_kuhlii" name="axis_kuhlii_vendor" remote="axiskuhlii" />
+
+</manifest>
